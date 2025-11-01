@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Helvetica;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    gap: 30px;
+}
+
+body a {
+    padding: 15px 20px;
+    text-decoration: none;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 900;
+    font-size: 20px;
+    background-color: #7c7c7c;
+    border-radius: 50%;
+}
+
+/* ESTRUTURA DA CALCULADORA */
+#calculadora {
+    width: 25%;
+    height: 700px;
+    background-color: #131313;
+    border-radius: 50px;
+}
+
+#ecra {
+    width: 80%;
+    height: 80px;
+    background-color: #686868;
+    margin: 70px auto;
+}
+
+/* BUTÕES DE NUMEROS */
+#buttons {
+    display: flex;
+    justify-content: center;
+    width: 80%;
+    margin: 0 auto;
+    gap: 30px;
+}
+
+#number-buttons {
+    display: grid;
+    flex: 3 1 0;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    gap: 10px;
+    align-content: start;
+}
+
+.number-button {
+    width: 100%;
+    height: 65px;
+    border-radius: 8px;
+    background-color: #fff;
+    font-size: 16px;
+    border: none;
+    transition: 0.4s;
+}
+
+.number-button:hover {
+    background-color: #d8d8d8;
+    transform: scale(1.05);
+}
+
+.number-button.zero {
+    grid-column: 2;
+    grid-row: span 2; /* O botão "0" ocupa duas colunas */
+    height: 100%;
+}
+
+#operation-buttons {
+    display: flex;
+    flex: 1 1 0;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.operation-button {
+    width: 100%;
+    height: 65px;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #ff7b00;
+    border: none;
+    transition: 0.4s;
+}
+
+#equal-button {
+    width: 100%;
+    height: 65px;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #ff7b00;
+    border: none;
+    transition: .4s;
+}
+
+#clear-button {
+    width: 100%;
+    height: 65px;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #ff7b00;
+    border: none;
+    transition: .4s;
+}
+
+#clear-button:hover, #equal-button:hover, .operation-button:hover{
+    background-color: #ff8e2b;
+    transform: scale(1.05);
+}
+
+/* INPUT */
+#display {
+    width: 100%;
+    height: 100%;
+    background: none;
+    border: none;
+    text-align: right;
+    padding: 0 20px;
+    font-size: 40px;
+    color: #fff;
+    pointer-events: none;
+}
+
+input::placeholder {
+    color: #ffffff;
+}
+
+.operation-button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+.operation-button:disabled:hover {
+    background-color: #cccccc;
+    transform: none;
+    cursor: not-allowed;
+}

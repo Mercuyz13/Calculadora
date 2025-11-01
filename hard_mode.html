@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hard Mode</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="JS/script.js"></script>
+</head>
+<body>
+    <a href="index.html">Back</a>
+    <div id="calculadora">
+        <div id="calculadora-content">
+            <div id="ecra">
+                <input type="text" id="display" readonly>
+            </div>
+            <div id="buttons">
+                <div id="number-buttons">
+                    <button class="number-button" onclick="add_number('1')">1</button>
+                    <button class="number-button" onclick="add_number('2')">2</button>
+                    <button class="number-button" onclick="add_number('3')">3</button>
+                    <button class="number-button" onclick="add_number('4')">4</button>
+                    <button class="number-button" onclick="add_number('5')">5</button>
+                    <button class="number-button" onclick="add_number('6')">6</button>
+                    <button class="number-button" onclick="add_number('7')">7</button>
+                    <button class="number-button" onclick="add_number('8')">8</button>
+                    <button class="number-button" onclick="add_number('9')">9</button>
+                    <button class="number-button zero" onclick="add_number(0)">0</button>
+                    <button class="number-button" onclick="add_number('.')">.</button>
+                </div>
+                <div id="operation-buttons">
+                    <button id="clear-button" onclick="clear_display()">C</button>
+                    <button class="operation-button" id="sum-button" onclick="add_operation('+')">+</button>
+                    <button class="operation-button" id="subtract-button" onclick="add_operation('-')">-</button>
+                    <button class="operation-button" id="multi-button" onclick="add_operation('*')">x</button>
+                    <button class="operation-button" id="division-button" onclick="add_operation('/')">/</button>
+                    <button id="equal-button" onclick="result_button()">=</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
